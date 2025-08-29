@@ -1,0 +1,420 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+}
+body{
+margin: 0;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+line-height: 1.6;
+background: #fff;
+color:#333;
+}
+header{
+background-color: white;
+height: 80px;
+padding: 35px 0px;  
+margin-bottom: 80px;
+margin-top: 6px;
+}
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    margin-top: 3px;
+}
+nav .logo {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    margin-bottom: 40px;
+    
+
+}
+nav ul a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 40px;
+}
+nav .phone {
+    font-weight: bold;
+    color: white;
+}
+.hero {
+    height: 100vh;
+    background: url(https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D) no-repeat center center/cover;
+    padding: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    text-align: center;
+}
+.hero text {
+    display: flex;
+    flex-direction: column;
+letter-spacing: 2px;
+    gap: 10px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1e40af;
+    text-transform: uppercase;
+
+}
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 00;
+    margin: 0;
+}
+.hero button {
+    margin-top: 20px;
+
+color: white;
+    position: absolute;
+    padding: 12px 23px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hero button:hover {
+    background-color: #163377;
+}
+.About-section {
+    display: flex;
+    justify-content: center;
+   
+    gap: 40px;
+}
+.About-section img {
+    width: 450px;
+    max-width: 450px;
+    border-radius: 10px;
+    
+    display: flex;
+    padding: 60px ;
+}
+.About-text {
+max-width: 500px;
+display: flex;
+flex-direction: column;
+padding: 60px;
+}
+.About-text h2 {
+    font-size: 2rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: 15px;
+    
+}
+.About-text p {
+    margin-bottom: 15px;
+    margin-top: 12px;
+}
+.About-text button {
+    padding: 12px 24px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    background: grey;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.About-text button:hover {
+    background: darkgrey;
+}
+.image {
+    max-width: 1200px;
+    padding: 12px;
+    width: 100%;
+    height: 100%;
+    gap: 7px;
+   margin-bottom: 20%;
+   
+}
+.container {
+   max-width: 1100px;
+   margin: auto;
+    padding: 40px 20px;
+   
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+.card {
+    background-color: blue;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img.icon {
+    width: 40px;
+    margin-bottom: 15px;
+}
+h2 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    color: #1e40af;
+}
+p {
+    font-size: 0.95rem;
+}
+.air-conditioning {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+.air-conditioning .text {
+    flex: 1;
+    min-width: 280px;
+}
+.air-conditioning.text h2 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    color: black;
+}
+.air-conditioning .image {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+.air-conditioning .image img {
+    width: 50%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    background-color: darkgreen;
+    
+}
+.content {
+  flex: 1;
+  padding-right: 40px;
+  color: #444;  
+}
+.content h3 {
+    font-family: cursive;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 10px;
+}
+.content h1 {
+    font-size: 36px;
+    color: black;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+.content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: black;
+}
+.content ul {
+    margin-bottom: 20px;
+}
+.content ul li {
+    margin-bottom: 10px;
+    list-style: circle;
+    font-size: 16px;
+    color: black;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: blue;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+    color: black;
+}
+.btn:hover {
+    background-color: black;
+}
+.pic {
+    flex: 1;
+}
+.pic img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+@media (max-width: 900px) {
+    .section {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .content {
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+}
+.stats-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background-color: darkgrey;
+}
+.stat {
+    flex: 1;
+}
+.stat h2 {
+    font-size: 48px;
+    color: black;
+    margin-bottom: 10px;
+    font-weight: 300;
+
+}
+.stat p {
+    font-size: 18px;
+    color: black;
+    margin: 0;
+    
+}
+.menu-section {
+    text-align: center;
+    padding: 60px 20px 20px;
+}
+.menu-section h3 {
+    font-family: cursive;
+    font-size: 22px;
+    color: black;
+    margin-bottom: 10px;
+}
+.menu-section h1 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 40px;
+
+}
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 400px;
+    gap: 10px;
+}
+.menu-left {
+    flex: 1;
+    background-color: #444;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.menu-item {
+    margin-bottom: 30px;
+}
+.menu-item h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-item h2 a {
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+    transition: color 0.3s;
+}
+.menu-item h2 a:hover {
+    color: lightblue;
+}
+.menu-item p {
+    margin: 0;
+    font-size: 15px;
+    color: black;
+    line-height: 1.6;
+}
+.menu-right {
+    flex: 1;
+}
+.menu-right img {
+    min-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+@media (max-width:900px) {
+    .menu-container {
+        flex-direction: column;
+    }
+    .menu-right img {
+        height: 300px;
+    }
+}
+footer {
+    width: 100%;
+    min-height: 100vh;
+    background: darkblue;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+}
+.footer-contact {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.footer-logo h1 {
+font-size: 3rem;
+font-family: serif;
+}
+.footer-links {
+    display: block;
+    gap: 2rem;
+}
+.footer-links a, .footer-contact a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin: 5px 0;
+}
+.footer-links a:hover, .footer-contact a:hover {
+    color: #fff;
+}
+.socials {
+    margin-right: 10px;
+    color: #ccc;
+    font-size: 1.5rem;
+}
+
+
+
+    
+
+
